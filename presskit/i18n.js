@@ -1345,6 +1345,11 @@
       btn.setAttribute("aria-pressed", active ? "true" : "false");
     });
 
+    var trailerPageUrl = "trailer.html?lang=" + encodeURIComponent(lang);
+    var navTr = document.getElementById("nav-trailer");
+    if (navTr) navTr.setAttribute("href", trailerPageUrl);
+    var linkTr = document.getElementById("link-trailer-page");
+    if (linkTr) linkTr.setAttribute("href", trailerPageUrl);
     try { localStorage.setItem("bw_presskit_lang", lang); } catch (e) {}
     if (updateUrl) {
       try {
